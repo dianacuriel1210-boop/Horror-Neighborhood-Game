@@ -1,6 +1,0 @@
-res://demo/Demo.tscn
-res://addons/virtual_joystick_DX/vjdx_core_script.gd
-res://addons/virtual_joystick_DX/vjdx_joystick_handler.gd
-res://demo/hn_lite_player.gd
-res://demo/mobile_controls.gd
-res://demo/Player.tscn

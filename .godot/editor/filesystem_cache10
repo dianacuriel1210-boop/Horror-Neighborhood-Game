@@ -1,6 +1,6 @@
 3e2cc9f74922c2592e3236b3f5b5179c
-::res://::1797230710
-export_presets.cfg::TextFile::-1::1797132347::0::1::::<><><>0<>0<><>::
+::res://::1797298303
+export_presets.cfg::TextFile::-1::1797237473::0::1::::<><><>0<>0<><>::
 flashlight_pickup.gd::GDScript::4387220083387192883::1797127936::0::1::::<>Node3D<><>0<>0<><>::
 flashlight_pickup.tscn::PackedScene::8855869374388375145::1797118479::0::1::::<><><>0<>0<><>::uid://bt66vm08euia7::::res://horror_neighborhood/assets/survival-flashlight.glb<>uid://b3rg4ydsnhw0b::::res://flashlight_pickup.gd
 key_pickup.gd::GDScript::5071614444049932605::1797119196::0::1::::<>Node3D<><>0<>0<><>::
@@ -9,18 +9,18 @@ LICENSE.txt::TextFile::-1::1797109549::0::1::::<><><>0<>0<><>::
 README.md::TextFile::-1::1797109549::0::1::::<><><>0<>0<><>::
 Third-Party Notices.txt::TextFile::-1::1797109549::0::1::::<><><>0<>0<><>::
 ::res://addons/::1797125340
-::res://addons/virtual_joystick_DX/::1797131068
+::res://addons/virtual_joystick_DX/::1797231496
 CHANGELOG.md::TextFile::-1::1797125340::0::1::::<><><>0<>0<><>::
 plugin.cfg::TextFile::-1::1797125340::0::1::::<><><>0<>0<><>::
 README.md::TextFile::-1::1797125340::0::1::::<><><>0<>0<><>::
 vjdx_action_binding.gd::GDScript::4888443367896035210::1797125340::0::1::::VJDXActionBinding<>Resource<><>0<>0<><>::
 vjdx_asset_icon.png::CompressedTexture2D::8672832373545628173::1797125340::1797125341::1::::<><><>0<>0<>b6297b957bdb952c8d7d93132d47f8c0<>res://.godot/imported/vjdx_asset_icon.png-a00bca3d23f506566c859d0e068a1517.ctex::
-vjdx_core_script.gd::GDScript::1318837410014633428::1797131068::0::1::::VirtualJoystickDX<>Control<><>0<>1<><>::
+vjdx_core_script.gd::GDScript::1318837410014633428::1797231496::0::1::::VirtualJoystickDX<>Control<><>0<>1<><>::
 vjdx_dpad_handler.gd::GDScript::8713280688510073109::1797125340::0::1::::VJDXDpadHandler<>RefCounted<><>0<>0<><>::
 vjdx_haptics.gd::GDScript::2735072128902170109::1797125340::0::1::::VJDXHaptics<>RefCounted<><>0<>0<><>::
 vjdx_hardware_detector.gd::GDScript::5348195258505952861::1797125340::0::1::::VJDXHardwareDetector<>RefCounted<><>0<>0<><>::
 vjdx_icon.svg::CompressedTexture2D::6575632593546824066::1797125340::1797125341::1::::<><><>0<>0<>8e995ce0eb0dae6e00fe386362505d6f<>res://.godot/imported/vjdx_icon.svg-071337b44e93a2e81a688791afb8e91a.ctex::
-vjdx_joystick_handler.gd::GDScript::4909013736140410527::1797125340::0::1::::VJDXJoystickHandler<>RefCounted<><>0<>0<><>::
+vjdx_joystick_handler.gd::GDScript::4909013736140410527::1797231496::0::1::::VJDXJoystickHandler<>RefCounted<><>0<>0<><>::
 vjdx_plugin_launcher.gd::GDScript::7936106253694878352::1797125340::0::1::::<>EditorPlugin<><>0<>1<><>::
 vjdx_region.gd::GDScript::547746032031478212::1797125340::0::1::::VJDXRegion<>RefCounted<><>0<>0<><>::
 vjdx_renderer.gd::GDScript::7947567523326942359::1797125340::0::1::::VJDXRenderer<>RefCounted<><>0<>0<><>::
@@ -45,12 +45,13 @@ right.svg::CompressedTexture2D::7900516686585615402::1797125340::1797125341::1::
 up.svg::CompressedTexture2D::2234382197945317643::1797125340::1797125341::1::::<><><>0<>0<>d8f8d270fb4b4a64718ebec6b96143cc<>res://.godot/imported/up.svg-f4191599d64b02cc037b60d0b2188f8c.ctex::
 up_left.svg::CompressedTexture2D::6455461107692443382::1797125340::1797125341::1::::<><><>0<>0<>e4a831234a9ef51fe43b90020fd99f83<>res://.godot/imported/up_left.svg-c19b65191b365b873ef6475f797f14a2.ctex::
 up_right.svg::CompressedTexture2D::5613891664601423567::1797125340::1797125341::1::::<><><>0<>0<>453475cac308cb616ff745c8c5ff285b<>res://.godot/imported/up_right.svg-aab9737e1f76d8420f9b6975756ad30b.ctex::
-::res://demo/::1797132316
-Demo.tscn::PackedScene::2691489846745115682::1797132316::0::1::::<><><>0<>0<><>::uid://cunjtmionjycx::::res://demo/hn_lite_demo.gd<>res://horror_neighborhood/scenes/HN_Lite_Street.tscn<>uid://dfih16er0y5a7::::res://demo/Player.tscn<>uid://dyf340gxf04hp::::res://flashlight_pickup.tscn<>uid://bm5haglbliboh::::res://key_pickup.tscn<>uid://s14cay7m5d2c::::res://addons/virtual_joystick_DX/vjdx_core_script.gd<>uid://bmgx6s3wfpjvj::::res://demo/linterna.gd
+::res://demo/::1797237808
+Demo.tscn::PackedScene::2691489846745115682::1797237808::0::1::::<><><>0<>0<><>::uid://cunjtmionjycx::::res://demo/hn_lite_demo.gd<>res://horror_neighborhood/scenes/HN_Lite_Street.tscn<>uid://dfih16er0y5a7::::res://demo/Player.tscn<>uid://dyf340gxf04hp::::res://flashlight_pickup.tscn<>uid://bm5haglbliboh::::res://key_pickup.tscn<>uid://s14cay7m5d2c::::res://addons/virtual_joystick_DX/vjdx_core_script.gd<>uid://bmgx6s3wfpjvj::::res://demo/linterna.gd<>uid://bmbfm8kyseiuy::::res://demo/mobile_controls.gd
 hn_lite_demo.gd::GDScript::6204036177261205011::1797109555::0::1::::<>Node3D<><>0<>0<><>::
-hn_lite_player.gd::GDScript::1793039467780848111::1797132316::0::1::::<>CharacterBody3D<><>0<>0<><>::
+hn_lite_player.gd::GDScript::1793039467780848111::1797237303::0::1::::<>CharacterBody3D<><>0<>0<><>::
 linterna.gd::GDScript::3242525914000216703::1797128142::0::1::::<>Button<><>0<>0<><>::
-Player.tscn::PackedScene::7527194376102696584::1797130556::0::1::::<><><>0<>0<><>::uid://0stdlmp2opm2::::res://demo/hn_lite_player.gd
+mobile_controls.gd::GDScript::3231077949427510816::1797233222::0::1::::<>Control<><>0<>0<><>::
+Player.tscn::PackedScene::7527194376102696584::1797236513::0::1::::<><><>0<>0<><>::uid://0stdlmp2opm2::::res://demo/hn_lite_player.gd
 ::res://horror_neighborhood/::1797125132
 ::res://horror_neighborhood/assets/::1797120347
 antique key 3d model.glb::PackedScene::781984176796304821::1797112467::1797112501::1::::<><><>0<>0<>d5a65cddc9db7919c2c7e2d94568bb99<>res://.godot/imported/antique key 3d model.glb-c9a71a0f538186fb31ddbffb3a3a0998.scn::uid://bho6so0q1lc3p::::res://horror_neighborhood/assets/antique key 3d model_antique+key+3d+model_basecolor.jpg<>uid://btt26ggwi3yks::::res://horror_neighborhood/assets/antique key 3d model_antique+key+3d+model_rm.jpg<>uid://ckdsbmuhidi5r::::res://horror_neighborhood/assets/antique key 3d model_antique+key+3d+model_normal.jpg
