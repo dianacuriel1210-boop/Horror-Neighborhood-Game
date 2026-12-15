@@ -1,0 +1,22 @@
+[gd_scene load_steps=5 format=3]
+
+[ext_resource type="ArrayMesh" path="res://horror_neighborhood/meshes/m0054_Barrier_Sawhorse.obj" id="1"]
+[ext_resource type="Material" path="res://horror_neighborhood/materials/M_BarrierStripes.tres" id="2"]
+[ext_resource type="Material" path="res://horror_neighborhood/materials/M_WoodWeathered.tres" id="3"]
+
+[sub_resource type="BoxShape3D" id="col0"]
+size = Vector3(2, 1.1146, 0.76292)
+
+[node name="Barrier_Sawhorse" type="Node3D"]
+
+[node name="N0000_Barrier_Sawhorse" type="MeshInstance3D" parent="."]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 0)
+mesh = ExtResource("1")
+surface_material_override/0 = ExtResource("2")
+surface_material_override/1 = ExtResource("3")
+
+[node name="Collision" type="StaticBody3D" parent="."]
+
+[node name="C000_Barrier_Sawhorse" type="CollisionShape3D" parent="Collision"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.552709, 0)
+shape = SubResource("col0")

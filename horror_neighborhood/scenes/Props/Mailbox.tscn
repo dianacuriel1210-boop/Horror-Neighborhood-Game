@@ -1,0 +1,22 @@
+[gd_scene load_steps=5 format=3]
+
+[ext_resource type="ArrayMesh" path="res://horror_neighborhood/meshes/m0052_Mailbox.obj" id="1"]
+[ext_resource type="Material" path="res://horror_neighborhood/materials/M_WoodWeathered.tres" id="2"]
+[ext_resource type="Material" path="res://horror_neighborhood/materials/M_RustGray.tres" id="3"]
+
+[sub_resource type="BoxShape3D" id="col0"]
+size = Vector3(0.24, 1.32, 0.5)
+
+[node name="Mailbox" type="Node3D"]
+
+[node name="N0000_Mailbox" type="MeshInstance3D" parent="."]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 0)
+mesh = ExtResource("1")
+surface_material_override/0 = ExtResource("2")
+surface_material_override/1 = ExtResource("3")
+
+[node name="Collision" type="StaticBody3D" parent="."]
+
+[node name="C000_Mailbox" type="CollisionShape3D" parent="Collision"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.66, 0)
+shape = SubResource("col0")

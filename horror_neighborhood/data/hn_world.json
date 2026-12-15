@@ -1,0 +1,118 @@
+{
+ "moon": "../L02_Moon",
+ "wind": {
+  "baseDirection": 35.0,
+  "directionWander": 18.0,
+  "baseStrength": [
+   0.3499999940395355,
+   0.6000000238418579
+  ],
+  "gustInterval": [
+   2.0,
+   10.0
+  ],
+  "gustPeak": [
+   0.5,
+   1.399999976158142
+  ],
+  "gustAttack": [
+   0.5,
+   2.0
+  ],
+  "gustDecay": [
+   1.0,
+   4.5
+  ]
+ },
+ "weather": {
+  "previewIntensity": 0.699999988079071
+ },
+ "moonClouds": {
+  "moonIntensity": [
+   0.019999999552965164,
+   0.15000000596046448
+  ],
+  "coverRange": [
+   0.05000000074505806,
+   1.0
+  ],
+  "holdTime": [
+   3.0,
+   16.0
+  ],
+  "travelTime": [
+   2.5,
+   12.0
+  ],
+  "previewCover": 0.3499999940395355,
+  "ambientSwing": 0.25
+ },
+ "lightning": {
+  "interval": [
+   8.0,
+   20.0
+  ],
+  "distance": [
+   350.0,
+   2500.0
+  ],
+  "farChance": 0.25,
+  "flashColor": [
+   0.550000011920929,
+   0.6600000262260437,
+   1.0
+  ],
+  "flashIntensity": 2.4000000953674316,
+  "ambientBoost": 2.5,
+  "fillIntensity": 1.600000023841858,
+  "boltHeight": 330.0,
+  "boltColor": [
+   0.75,
+   0.82,
+   1.0
+  ],
+  "thunder": [
+   "res://horror_neighborhood/audio/Thunder_Far_1.ogg",
+   "res://horror_neighborhood/audio/Thunder_Far_2.ogg",
+   "res://horror_neighborhood/audio/Thunder_Far_3.ogg"
+  ],
+  "thunderVolume": [
+   0.25,
+   0.6000000238418579
+  ]
+ },
+ "ambience": {
+  "master": 0.5,
+  "voices": 8,
+  "beds": [
+   {
+    "player": "../A03_Rain_50",
+    "kind": 0,
+    "volume": 0.800000011920929,
+    "swing": 0.20000000298023224
+   },
+   {
+    "player": "../A01_HouseRain_House_R2",
+    "kind": 0,
+    "volume": 1.0,
+    "swing": 0.15000000596046448
+   },
+   {
+    "player": "../A00_Wind_Bed",
+    "kind": 1,
+    "volume": 0.20000000298023224,
+    "swing": 0.3499999940395355
+   }
+  ],
+  "events": [],
+  "silenceInterval": [
+   70.0,
+   160.0
+  ],
+  "silenceLength": [
+   6.0,
+   14.0
+  ],
+  "silenceDepth": 0.11999999731779099
+ }
+}

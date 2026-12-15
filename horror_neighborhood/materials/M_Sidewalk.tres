@@ -1,0 +1,28 @@
+[gd_resource type="ShaderMaterial" load_steps=5 format=3]
+
+[ext_resource type="Shader" path="res://horror_neighborhood/shaders/hn_wet_surface.gdshader" id="1"]
+[ext_resource type="Texture2D" path="res://horror_neighborhood/textures/Sidewalk_BaseMap.png" id="2"]
+[ext_resource type="Texture2D" path="res://horror_neighborhood/textures/Sidewalk_Normal.png" id="3"]
+[ext_resource type="Texture2D" path="res://horror_neighborhood/textures/Sidewalk_Mask.png" id="4"]
+
+[resource]
+resource_name = "M_Sidewalk"
+shader = ExtResource("1")
+shader_parameter/base_map = ExtResource("2")
+shader_parameter/bump_map = ExtResource("3")
+shader_parameter/mask_map = ExtResource("4")
+shader_parameter/uv_scale = Vector2(0.25, 0.25)
+shader_parameter/uv_offset = Vector2(0, 0.75)
+shader_parameter/base_color = Color(0.92, 0.93, 0.95, 1)
+shader_parameter/moss_color = Color(0.17, 0.2, 0.12, 1)
+shader_parameter/bump_scale = 1
+shader_parameter/smoothness = 1
+shader_parameter/occlusion_strength = 1
+shader_parameter/anti_tile = 0
+shader_parameter/macro_scale = 0.06
+shader_parameter/macro_strength = 0.22
+shader_parameter/wetness_mul = 1
+shader_parameter/puddle_amount = 0.8
+shader_parameter/puddle_scale = 0.22
+shader_parameter/ripple_scale = 3
+shader_parameter/moss_amount = 0.65

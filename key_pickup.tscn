@@ -1,0 +1,20 @@
+[gd_scene load_steps=4 format=3 uid="uid://bm5haglbliboh"]
+
+[ext_resource type="Script" uid="uid://ceiy0p0utqm58" path="res://key_pickup.gd" id="1_e2yvc"]
+[ext_resource type="PackedScene" uid="uid://le2fu505jwif" path="res://horror_neighborhood/assets/antique key 3d model.glb" id="1_ljgls"]
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_e2yvc"]
+size = Vector3(1, 1, 0.3579712)
+
+[node name="KeyPickup" type="Node3D"]
+script = ExtResource("1_e2yvc")
+
+[node name="antique key 3d model" parent="." instance=ExtResource("1_ljgls")]
+transform = Transform3D(0.3, 0, 0, 0, 0.3, 0, 0, 0, 0.3, 0, 0, 0)
+
+[node name="Area3D" type="Area3D" parent="antique key 3d model"]
+transform = Transform3D(0.99999994, 0, 0, 0, 0.99999994, 0, 0, 0, 0.99999994, 0, 0, 0)
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="antique key 3d model/Area3D"]
+transform = Transform3D(1.0000001, 0, 0, 0, 1.0000001, 0, 0, 0, 1.0000001, 0, 0.5378187, -0.008941653)
+shape = SubResource("BoxShape3D_e2yvc")

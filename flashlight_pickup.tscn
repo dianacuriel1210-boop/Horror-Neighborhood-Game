@@ -1,0 +1,19 @@
+[gd_scene load_steps=4 format=3 uid="uid://dyf340gxf04hp"]
+
+[ext_resource type="PackedScene" uid="uid://bt66vm08euia7" path="res://horror_neighborhood/assets/survival-flashlight.glb" id="1_0e21c"]
+[ext_resource type="Script" uid="uid://b3rg4ydsnhw0b" path="res://flashlight_pickup.gd" id="1_yojrn"]
+
+[sub_resource type="SphereShape3D" id="SphereShape3D_0e21c"]
+
+[node name="FlashlightPickup" type="Node3D"]
+script = ExtResource("1_yojrn")
+
+[node name="survival-flashlight" parent="." instance=ExtResource("1_0e21c")]
+transform = Transform3D(0.5, 0, 0, 0, 0.5, 0, 0, 0, 0.5, 0, 0, 0)
+
+[node name="Area3D" type="Area3D" parent="survival-flashlight"]
+transform = Transform3D(2, 0, 0, 0, 2, 0, 0, 0, 2, 0, 0, 0)
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="survival-flashlight/Area3D"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.02041173, 0.5608685, 0.04066491)
+shape = SubResource("SphereShape3D_0e21c")

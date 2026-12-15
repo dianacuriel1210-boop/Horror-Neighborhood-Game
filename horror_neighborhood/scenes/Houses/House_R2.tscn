@@ -1,0 +1,439 @@
+[gd_scene load_steps=60 format=3 uid="uid://cpcyl6mbx3f72"]
+
+[ext_resource type="ArrayMesh" uid="uid://bsjwnsje8cqsl" path="res://horror_neighborhood/meshes/m0149_Shell.obj" id="1"]
+[ext_resource type="Material" path="res://horror_neighborhood/materials/M_Plaster_Cream.tres" id="2"]
+[ext_resource type="Material" path="res://horror_neighborhood/materials/M_Interior.tres" id="3"]
+[ext_resource type="Material" path="res://horror_neighborhood/materials/M_Shingles.tres" id="4"]
+[ext_resource type="Material" path="res://horror_neighborhood/materials/M_RoofUnder.tres" id="5"]
+[ext_resource type="Material" path="res://horror_neighborhood/materials/M_WoodTrim.tres" id="6"]
+[ext_resource type="Material" path="res://horror_neighborhood/materials/M_WoodWeathered.tres" id="7"]
+[ext_resource type="Material" path="res://horror_neighborhood/materials/M_Brick.tres" id="8"]
+[ext_resource type="Material" path="res://horror_neighborhood/materials/M_Concrete.tres" id="9"]
+[ext_resource type="Material" path="res://horror_neighborhood/materials/M_RustGray.tres" id="10"]
+[ext_resource type="Material" path="res://horror_neighborhood/materials/M_Ivy.tres" id="11"]
+[ext_resource type="Material" path="res://horror_neighborhood/materials/M_Terracotta.tres" id="12"]
+[ext_resource type="Material" path="res://horror_neighborhood/materials/M_Bark.tres" id="13"]
+[ext_resource type="Material" path="res://horror_neighborhood/materials/M_Block.tres" id="14"]
+[ext_resource type="ArrayMesh" uid="uid://dyvhvewqskvg7" path="res://horror_neighborhood/meshes/m0046_Window_Lit.obj" id="15"]
+[ext_resource type="Material" path="res://horror_neighborhood/materials/M_WindowLit.tres" id="16"]
+[ext_resource type="Material" path="res://horror_neighborhood/materials/M_CurtainLit.tres" id="17"]
+[ext_resource type="Material" path="res://horror_neighborhood/materials/M_InteriorRoomLit.tres" id="18"]
+[ext_resource type="ArrayMesh" uid="uid://b38rmb75t4yp5" path="res://horror_neighborhood/meshes/m0009_Window_Boarded_B.obj" id="19"]
+[ext_resource type="Material" path="res://horror_neighborhood/materials/M_Glass.tres" id="20"]
+[ext_resource type="Material" path="res://horror_neighborhood/materials/M_Plywood.tres" id="21"]
+[ext_resource type="Material" path="res://horror_neighborhood/materials/M_InteriorRoom.tres" id="22"]
+[ext_resource type="ArrayMesh" uid="uid://bwbp4n3kgojy5" path="res://horror_neighborhood/meshes/m0016_Window_Curtain_B.obj" id="23"]
+[ext_resource type="Material" path="res://horror_neighborhood/materials/M_Curtain.tres" id="24"]
+[ext_resource type="ArrayMesh" uid="uid://crgh1wi1tjkfc" path="res://horror_neighborhood/meshes/m0019_Window_Curtain_A.obj" id="25"]
+[ext_resource type="ArrayMesh" uid="uid://2fu1kilosg4c" path="res://horror_neighborhood/meshes/m0041_Casing.obj" id="26"]
+[ext_resource type="ArrayMesh" uid="uid://n31rvknvhu4q" path="res://horror_neighborhood/meshes/m0151_Leaf.obj" id="27"]
+[ext_resource type="Material" path="res://horror_neighborhood/materials/M_Door_Red.tres" id="28"]
+[ext_resource type="Material" path="res://horror_neighborhood/materials/M_Chrome.tres" id="29"]
+[ext_resource type="ArrayMesh" uid="uid://car0i35xnqpwr" path="res://horror_neighborhood/meshes/m0008_Window_Boarded_A.obj" id="30"]
+[ext_resource type="Script" uid="uid://bp6wee7ahj4yi" path="res://horror_neighborhood/scenes/Houses/door_interaction.gd" id="30_r4est"]
+[ext_resource type="ArrayMesh" uid="uid://bvla56dvd8qpk" path="res://horror_neighborhood/meshes/m0001_Window_Intact.obj" id="31"]
+[ext_resource type="ArrayMesh" uid="uid://c4hjtdlfxl7gr" path="res://horror_neighborhood/meshes/m0005_Window_Broken_A.obj" id="32"]
+[ext_resource type="ArrayMesh" uid="uid://bgydjq76g0lsp" path="res://horror_neighborhood/meshes/m0015_Window_Broken_B.obj" id="33"]
+[ext_resource type="Shape3D" path="res://horror_neighborhood/collision/m0149_Shell.tres" id="34"]
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_qtabp"]
+size = Vector3(1.071167, 2.6053467, 1)
+
+[sub_resource type="BoxShape3D" id="col0"]
+size = Vector3(1.3, 1.55, 0.22)
+
+[sub_resource type="BoxShape3D" id="col1"]
+size = Vector3(1.3, 1.55, 0.22)
+
+[sub_resource type="BoxShape3D" id="col2"]
+size = Vector3(1.3, 1.55, 0.22)
+
+[sub_resource type="BoxShape3D" id="col3"]
+size = Vector3(1.3, 1.55, 0.22)
+
+[sub_resource type="BoxShape3D" id="col4"]
+size = Vector3(1.3, 1.55, 0.22)
+
+[sub_resource type="BoxShape3D" id="col5"]
+size = Vector3(0.96, 2.12, 0.045)
+
+[sub_resource type="BoxShape3D" id="col6"]
+size = Vector3(1.3, 1.55, 0.22)
+
+[sub_resource type="BoxShape3D" id="col7"]
+size = Vector3(1.3, 1.55, 0.22)
+
+[sub_resource type="BoxShape3D" id="col8"]
+size = Vector3(1.3, 1.55, 0.22)
+
+[sub_resource type="BoxShape3D" id="col9"]
+size = Vector3(1.3, 1.55, 0.22)
+
+[sub_resource type="BoxShape3D" id="col10"]
+size = Vector3(1.3, 1.55, 0.22)
+
+[sub_resource type="BoxShape3D" id="col11"]
+size = Vector3(1.3, 1.55, 0.22)
+
+[sub_resource type="BoxShape3D" id="col12"]
+size = Vector3(1.3, 1.55, 0.22)
+
+[sub_resource type="BoxShape3D" id="col13"]
+size = Vector3(1.3, 1.55, 0.22)
+
+[sub_resource type="BoxShape3D" id="col14"]
+size = Vector3(1.3, 1.55, 0.22)
+
+[sub_resource type="BoxShape3D" id="col15"]
+size = Vector3(1.3, 1.55, 0.22)
+
+[sub_resource type="BoxShape3D" id="col16"]
+size = Vector3(1.3, 1.55, 0.22)
+
+[sub_resource type="BoxShape3D" id="col17"]
+size = Vector3(1.3, 1.55, 0.22)
+
+[sub_resource type="BoxShape3D" id="col18"]
+size = Vector3(1.3, 1.55, 0.22)
+
+[sub_resource type="BoxShape3D" id="col19"]
+size = Vector3(1.3, 1.55, 0.22)
+
+[sub_resource type="BoxShape3D" id="col20"]
+size = Vector3(1.3, 1.55, 0.22)
+
+[sub_resource type="BoxShape3D" id="col21"]
+size = Vector3(1.3, 1.55, 0.22)
+
+[sub_resource type="BoxShape3D" id="col22"]
+size = Vector3(1.3, 1.55, 0.22)
+
+[node name="House_R2" type="Node3D"]
+
+[node name="N0000_Shell" type="MeshInstance3D" parent="."]
+mesh = ExtResource("1")
+surface_material_override/0 = ExtResource("2")
+surface_material_override/1 = ExtResource("3")
+surface_material_override/2 = ExtResource("4")
+surface_material_override/3 = ExtResource("5")
+surface_material_override/4 = ExtResource("6")
+surface_material_override/5 = ExtResource("7")
+surface_material_override/6 = ExtResource("8")
+surface_material_override/7 = ExtResource("9")
+surface_material_override/8 = ExtResource("10")
+surface_material_override/9 = ExtResource("11")
+surface_material_override/10 = ExtResource("12")
+surface_material_override/11 = ExtResource("13")
+surface_material_override/12 = ExtResource("14")
+
+[node name="N0001_Window_Lit" type="MeshInstance3D" parent="."]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -3.27673, 1.7, 5.16856)
+cast_shadow = 0
+mesh = ExtResource("15")
+surface_material_override/0 = ExtResource("6")
+surface_material_override/1 = ExtResource("16")
+surface_material_override/2 = ExtResource("17")
+surface_material_override/3 = ExtResource("18")
+
+[node name="N0002_Window_Boarded_B" type="MeshInstance3D" parent="."]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 3.27673, 1.7, 5.16856)
+cast_shadow = 0
+mesh = ExtResource("19")
+surface_material_override/0 = ExtResource("6")
+surface_material_override/1 = ExtResource("20")
+surface_material_override/2 = ExtResource("21")
+surface_material_override/3 = ExtResource("22")
+
+[node name="N0003_Window_Curtain_B" type="MeshInstance3D" parent="."]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -3.27673, 4.7, 5.16856)
+cast_shadow = 0
+mesh = ExtResource("23")
+surface_material_override/0 = ExtResource("6")
+surface_material_override/1 = ExtResource("20")
+surface_material_override/2 = ExtResource("24")
+surface_material_override/3 = ExtResource("22")
+
+[node name="N0004_Window_Boarded_B" type="MeshInstance3D" parent="."]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 4.7, 5.16856)
+cast_shadow = 0
+mesh = ExtResource("19")
+surface_material_override/0 = ExtResource("6")
+surface_material_override/1 = ExtResource("20")
+surface_material_override/2 = ExtResource("21")
+surface_material_override/3 = ExtResource("22")
+
+[node name="N0005_Window_Curtain_A" type="MeshInstance3D" parent="."]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 3.27673, 4.7, 5.16856)
+cast_shadow = 0
+mesh = ExtResource("25")
+surface_material_override/0 = ExtResource("6")
+surface_material_override/1 = ExtResource("20")
+surface_material_override/2 = ExtResource("24")
+surface_material_override/3 = ExtResource("22")
+
+[node name="N0006_Casing" type="MeshInstance3D" parent="."]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.460874, 0.8, 5.16856)
+mesh = ExtResource("26")
+surface_material_override/0 = ExtResource("6")
+surface_material_override/1 = ExtResource("9")
+
+[node name="N0007_Leaf" type="MeshInstance3D" parent="."]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.940874, 0.82, 5.09856)
+mesh = ExtResource("27")
+surface_material_override/0 = ExtResource("28")
+surface_material_override/1 = ExtResource("29")
+
+[node name="DoorArea" type="Area3D" parent="N0007_Leaf" node_paths=PackedStringArray("door_leaf")]
+script = ExtResource("30_r4est")
+door_leaf = NodePath("..")
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="N0007_Leaf/DoorArea"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.46526718, 0.8026733, -0.32609987)
+shape = SubResource("BoxShape3D_qtabp")
+
+[node name="N0008_Window_Boarded_A" type="MeshInstance3D" parent="."]
+transform = Transform3D(-6.18898e-07, 0, 1, 0, 1, 0, -1, 0, -6.18898e-07, 4.91509, 1.7, 3.87642)
+cast_shadow = 0
+mesh = ExtResource("30")
+surface_material_override/0 = ExtResource("6")
+surface_material_override/1 = ExtResource("21")
+
+[node name="N0009_Window_Intact" type="MeshInstance3D" parent="."]
+transform = Transform3D(-6.18898e-07, 0, 1, 0, 1, 0, -1, 0, -6.18898e-07, 4.91509, 1.7, 1.29214)
+cast_shadow = 0
+mesh = ExtResource("31")
+surface_material_override/0 = ExtResource("6")
+surface_material_override/1 = ExtResource("20")
+surface_material_override/2 = ExtResource("22")
+
+[node name="N0010_Window_Curtain_B" type="MeshInstance3D" parent="."]
+transform = Transform3D(-6.18898e-07, 0, 1, 0, 1, 0, -1, 0, -6.18898e-07, 4.91509, 1.7, -1.29214)
+cast_shadow = 0
+mesh = ExtResource("23")
+surface_material_override/0 = ExtResource("6")
+surface_material_override/1 = ExtResource("20")
+surface_material_override/2 = ExtResource("24")
+surface_material_override/3 = ExtResource("22")
+
+[node name="N0011_Window_Intact" type="MeshInstance3D" parent="."]
+transform = Transform3D(-6.18898e-07, 0, 1, 0, 1, 0, -1, 0, -6.18898e-07, 4.91509, 1.7, -3.87642)
+cast_shadow = 0
+mesh = ExtResource("31")
+surface_material_override/0 = ExtResource("6")
+surface_material_override/1 = ExtResource("20")
+surface_material_override/2 = ExtResource("22")
+
+[node name="N0012_Window_Broken_A" type="MeshInstance3D" parent="."]
+transform = Transform3D(-6.18898e-07, 0, 1, 0, 1, 0, -1, 0, -6.18898e-07, 4.91509, 4.7, -1.29214)
+cast_shadow = 0
+mesh = ExtResource("32")
+surface_material_override/0 = ExtResource("6")
+surface_material_override/1 = ExtResource("20")
+surface_material_override/2 = ExtResource("22")
+
+[node name="N0013_Window_Broken_A" type="MeshInstance3D" parent="."]
+transform = Transform3D(-6.18898e-07, 0, 1, 0, 1, 0, -1, 0, -6.18898e-07, 4.91509, 4.7, -3.87642)
+cast_shadow = 0
+mesh = ExtResource("32")
+surface_material_override/0 = ExtResource("6")
+surface_material_override/1 = ExtResource("20")
+surface_material_override/2 = ExtResource("22")
+
+[node name="N0014_Window_Broken_B" type="MeshInstance3D" parent="."]
+transform = Transform3D(-1, 0, 0, 0, 1, 0, 0, 0, -1, 3.27673, 1.7, -5.16856)
+cast_shadow = 0
+mesh = ExtResource("33")
+surface_material_override/0 = ExtResource("6")
+surface_material_override/1 = ExtResource("20")
+surface_material_override/2 = ExtResource("22")
+
+[node name="N0015_Window_Intact" type="MeshInstance3D" parent="."]
+transform = Transform3D(-1, 0, 0, 0, 1, 0, 0, 0, -1, 0, 1.7, -5.16856)
+cast_shadow = 0
+mesh = ExtResource("31")
+surface_material_override/0 = ExtResource("6")
+surface_material_override/1 = ExtResource("20")
+surface_material_override/2 = ExtResource("22")
+
+[node name="N0016_Window_Boarded_B" type="MeshInstance3D" parent="."]
+transform = Transform3D(-1, 0, 0, 0, 1, 0, 0, 0, -1, -3.27673, 1.7, -5.16856)
+cast_shadow = 0
+mesh = ExtResource("19")
+surface_material_override/0 = ExtResource("6")
+surface_material_override/1 = ExtResource("20")
+surface_material_override/2 = ExtResource("21")
+surface_material_override/3 = ExtResource("22")
+
+[node name="N0017_Window_Broken_A" type="MeshInstance3D" parent="."]
+transform = Transform3D(-1, 0, 0, 0, 1, 0, 0, 0, -1, 3.27673, 4.7, -5.16856)
+cast_shadow = 0
+mesh = ExtResource("32")
+surface_material_override/0 = ExtResource("6")
+surface_material_override/1 = ExtResource("20")
+surface_material_override/2 = ExtResource("22")
+
+[node name="N0018_Window_Curtain_A" type="MeshInstance3D" parent="."]
+transform = Transform3D(-1, 0, 0, 0, 1, 0, 0, 0, -1, 0, 4.7, -5.16856)
+cast_shadow = 0
+mesh = ExtResource("25")
+surface_material_override/0 = ExtResource("6")
+surface_material_override/1 = ExtResource("20")
+surface_material_override/2 = ExtResource("24")
+surface_material_override/3 = ExtResource("22")
+
+[node name="N0019_Window_Broken_B" type="MeshInstance3D" parent="."]
+transform = Transform3D(-1, 0, 0, 0, 1, 0, 0, 0, -1, -3.27673, 4.7, -5.16856)
+cast_shadow = 0
+mesh = ExtResource("33")
+surface_material_override/0 = ExtResource("6")
+surface_material_override/1 = ExtResource("20")
+surface_material_override/2 = ExtResource("22")
+
+[node name="N0020_Window_Curtain_A" type="MeshInstance3D" parent="."]
+transform = Transform3D(-6.18898e-07, 0, -1, 0, 1, 0, 1, 0, -6.18898e-07, -4.91509, 1.7, -3.87642)
+cast_shadow = 0
+mesh = ExtResource("25")
+surface_material_override/0 = ExtResource("6")
+surface_material_override/1 = ExtResource("20")
+surface_material_override/2 = ExtResource("24")
+surface_material_override/3 = ExtResource("22")
+
+[node name="N0021_Window_Boarded_A" type="MeshInstance3D" parent="."]
+transform = Transform3D(-6.18898e-07, 0, -1, 0, 1, 0, 1, 0, -6.18898e-07, -4.91509, 1.7, 3.87642)
+cast_shadow = 0
+mesh = ExtResource("30")
+surface_material_override/0 = ExtResource("6")
+surface_material_override/1 = ExtResource("21")
+
+[node name="N0022_Window_Boarded_A" type="MeshInstance3D" parent="."]
+transform = Transform3D(-6.18898e-07, 0, -1, 0, 1, 0, 1, 0, -6.18898e-07, -4.91509, 4.7, -1.29214)
+cast_shadow = 0
+mesh = ExtResource("30")
+surface_material_override/0 = ExtResource("6")
+surface_material_override/1 = ExtResource("21")
+
+[node name="N0023_Window_Intact" type="MeshInstance3D" parent="."]
+transform = Transform3D(-6.18898e-07, 0, -1, 0, 1, 0, 1, 0, -6.18898e-07, -4.91509, 4.7, 1.29214)
+cast_shadow = 0
+mesh = ExtResource("31")
+surface_material_override/0 = ExtResource("6")
+surface_material_override/1 = ExtResource("20")
+surface_material_override/2 = ExtResource("22")
+
+[node name="N0024_Window_Boarded_B" type="MeshInstance3D" parent="."]
+transform = Transform3D(-6.18898e-07, 0, -1, 0, 1, 0, 1, 0, -6.18898e-07, -4.91509, 4.7, 3.87642)
+cast_shadow = 0
+mesh = ExtResource("19")
+surface_material_override/0 = ExtResource("6")
+surface_material_override/1 = ExtResource("20")
+surface_material_override/2 = ExtResource("21")
+surface_material_override/3 = ExtResource("22")
+
+[node name="L00_WindowLight" type="OmniLight3D" parent="."]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -3.27673, 2.57, 3.56856)
+light_color = Color(1, 0.6, 0.32, 1)
+light_energy = 0.312
+light_volumetric_fog_energy = 0.3
+light_cull_mask = 4294967291
+shadow_enabled = true
+omni_range = 9.0
+
+[node name="Collision" type="StaticBody3D" parent="."]
+
+[node name="C000_Shell" type="CollisionShape3D" parent="Collision"]
+shape = ExtResource("34")
+
+[node name="C001_Window_Lit" type="CollisionShape3D" parent="Collision"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -3.27673, 2.425, 5.05856)
+shape = SubResource("col0")
+
+[node name="C002_Window_Boarded_B" type="CollisionShape3D" parent="Collision"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 3.27673, 2.425, 5.05856)
+shape = SubResource("col1")
+
+[node name="C003_Window_Curtain_B" type="CollisionShape3D" parent="Collision"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -3.27673, 5.425, 5.05856)
+shape = SubResource("col2")
+
+[node name="C004_Window_Boarded_B" type="CollisionShape3D" parent="Collision"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 5.425, 5.05856)
+shape = SubResource("col3")
+
+[node name="C005_Window_Curtain_A" type="CollisionShape3D" parent="Collision"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 3.27673, 5.425, 5.05856)
+shape = SubResource("col4")
+
+[node name="C006_Leaf" type="CollisionShape3D" parent="Collision"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.460874, 1.88, 5.09856)
+shape = SubResource("col5")
+
+[node name="C007_Window_Boarded_A" type="CollisionShape3D" parent="Collision"]
+transform = Transform3D(-6.18898e-07, 0, 1, 0, 1, 0, -1, 0, -6.18898e-07, 4.80509, 2.425, 3.87642)
+shape = SubResource("col6")
+
+[node name="C008_Window_Intact" type="CollisionShape3D" parent="Collision"]
+transform = Transform3D(-6.18898e-07, 0, 1, 0, 1, 0, -1, 0, -6.18898e-07, 4.80509, 2.425, 1.29214)
+shape = SubResource("col7")
+
+[node name="C009_Window_Curtain_B" type="CollisionShape3D" parent="Collision"]
+transform = Transform3D(-6.18898e-07, 0, 1, 0, 1, 0, -1, 0, -6.18898e-07, 4.80509, 2.425, -1.29214)
+shape = SubResource("col8")
+
+[node name="C010_Window_Intact" type="CollisionShape3D" parent="Collision"]
+transform = Transform3D(-6.18898e-07, 0, 1, 0, 1, 0, -1, 0, -6.18898e-07, 4.80509, 2.425, -3.87642)
+shape = SubResource("col9")
+
+[node name="C011_Window_Broken_A" type="CollisionShape3D" parent="Collision"]
+transform = Transform3D(-6.18898e-07, 0, 1, 0, 1, 0, -1, 0, -6.18898e-07, 4.80509, 5.425, -1.29214)
+shape = SubResource("col10")
+
+[node name="C012_Window_Broken_A" type="CollisionShape3D" parent="Collision"]
+transform = Transform3D(-6.18898e-07, 0, 1, 0, 1, 0, -1, 0, -6.18898e-07, 4.80509, 5.425, -3.87642)
+shape = SubResource("col11")
+
+[node name="C013_Window_Broken_B" type="CollisionShape3D" parent="Collision"]
+transform = Transform3D(-1, 0, 0, 0, 1, 0, 0, 0, -1, 3.27673, 2.425, -5.05856)
+shape = SubResource("col12")
+
+[node name="C014_Window_Intact" type="CollisionShape3D" parent="Collision"]
+transform = Transform3D(-1, 0, 0, 0, 1, 0, 0, 0, -1, 0, 2.425, -5.05856)
+shape = SubResource("col13")
+
+[node name="C015_Window_Boarded_B" type="CollisionShape3D" parent="Collision"]
+transform = Transform3D(-1, 0, 0, 0, 1, 0, 0, 0, -1, -3.27673, 2.425, -5.05856)
+shape = SubResource("col14")
+
+[node name="C016_Window_Broken_A" type="CollisionShape3D" parent="Collision"]
+transform = Transform3D(-1, 0, 0, 0, 1, 0, 0, 0, -1, 3.27673, 5.425, -5.05856)
+shape = SubResource("col15")
+
+[node name="C017_Window_Curtain_A" type="CollisionShape3D" parent="Collision"]
+transform = Transform3D(-1, 0, 0, 0, 1, 0, 0, 0, -1, 0, 5.425, -5.05856)
+shape = SubResource("col16")
+
+[node name="C018_Window_Broken_B" type="CollisionShape3D" parent="Collision"]
+transform = Transform3D(-1, 0, 0, 0, 1, 0, 0, 0, -1, -3.27673, 5.425, -5.05856)
+shape = SubResource("col17")
+
+[node name="C019_Window_Curtain_A" type="CollisionShape3D" parent="Collision"]
+transform = Transform3D(-6.18898e-07, 0, -1, 0, 1, 0, 1, 0, -6.18898e-07, -4.80509, 2.425, -3.87642)
+shape = SubResource("col18")
+
+[node name="C020_Window_Boarded_A" type="CollisionShape3D" parent="Collision"]
+transform = Transform3D(-6.18898e-07, 0, -1, 0, 1, 0, 1, 0, -6.18898e-07, -4.80509, 2.425, 3.87642)
+shape = SubResource("col19")
+
+[node name="C021_Window_Boarded_A" type="CollisionShape3D" parent="Collision"]
+transform = Transform3D(-6.18898e-07, 0, -1, 0, 1, 0, 1, 0, -6.18898e-07, -4.80509, 5.425, -1.29214)
+shape = SubResource("col20")
+
+[node name="C022_Window_Intact" type="CollisionShape3D" parent="Collision"]
+transform = Transform3D(-6.18898e-07, 0, -1, 0, 1, 0, 1, 0, -6.18898e-07, -4.80509, 5.425, 1.29214)
+shape = SubResource("col21")
+
+[node name="C023_Window_Boarded_B" type="CollisionShape3D" parent="Collision"]
+transform = Transform3D(-6.18898e-07, 0, -1, 0, 1, 0, 1, 0, -6.18898e-07, -4.80509, 5.425, 3.87642)
+shape = SubResource("col22")
+
+[node name="DoorPivot" type="Node3D" parent="."]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.98994255, 0, -1.4218245)

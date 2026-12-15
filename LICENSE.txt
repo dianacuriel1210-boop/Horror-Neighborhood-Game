@@ -1,0 +1,9 @@
+License - Horror Neighborhood Lite
+
+Free to use in personal and commercial games, videos, apps and other projects. Credit is appreciated, not required
+("Horror Neighborhood Lite by devilmoonw").
+
+You may not resell or redistribute the raw files (models, textures, sounds, shaders, scripts), alone or in another
+asset pack, even modified, and you may not use them to train AI models. Shipping them inside your own game is fine.
+
+Third-party parts (a font used to model the number plate, CC0 field recordings) are listed in Third-Party Notices.txt.

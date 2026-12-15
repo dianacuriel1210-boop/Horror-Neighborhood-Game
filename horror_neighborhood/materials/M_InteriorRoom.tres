@@ -1,0 +1,22 @@
+[gd_resource type="ShaderMaterial" load_steps=2 format=3]
+
+[ext_resource type="Shader" path="res://horror_neighborhood/shaders/hn_interior_room.gdshader" id="1"]
+
+[resource]
+resource_name = "M_InteriorRoom"
+shader = ExtResource("1")
+shader_parameter/z_quad = 0.4
+shader_parameter/win_w = 1.1
+shader_parameter/win_h = 1.45
+shader_parameter/wall_t = 0.22
+shader_parameter/sill = 0.9
+shader_parameter/room_h = 2.7
+shader_parameter/muntin_y = 0.52
+shader_parameter/lamp = 0
+shader_parameter/ambient = 1
+shader_parameter/exposure = 1
+shader_parameter/emission_color = Vector3(0, 0, 0)
+shader_parameter/night_fill = Vector3(0.15, 0.18, 0.24)
+shader_parameter/ambient_color = Vector3(0.009211, 0.01139, 0.01643)
+shader_parameter/moon_color = Vector3(0.3424, 0.3931, 0.5071)
+shader_parameter/moon_intensity = Vector2(0.02, 0.15)

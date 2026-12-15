@@ -1,0 +1,34 @@
+[gd_scene load_steps=5 format=3]
+
+[ext_resource type="ArrayMesh" path="res://horror_neighborhood/meshes/m0079_LampPost_Working.obj" id="1"]
+[ext_resource type="Material" path="res://horror_neighborhood/materials/M_RustGray.tres" id="2"]
+[ext_resource type="Material" path="res://horror_neighborhood/materials/M_LampGlass.tres" id="3"]
+
+[sub_resource type="CapsuleShape3D" id="col0"]
+radius = 0.12
+height = 6
+
+[node name="LampPost_Working" type="Node3D"]
+
+[node name="N0000_LampPost_Working" type="MeshInstance3D" parent="."]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 0)
+mesh = ExtResource("1")
+surface_material_override/0 = ExtResource("2")
+surface_material_override/1 = ExtResource("3")
+
+[node name="L00_Light" type="SpotLight3D" parent="."]
+transform = Transform3D(1, -0, 0, 0, -6.18898e-07, 1, -0, -1, -6.18898e-07, 0, 6.35, -1.65)
+light_color = Color(1, 0.52, 0.2, 1)
+light_energy = 13.2
+shadow_enabled = true
+light_volumetric_fog_energy = 0.3
+light_cull_mask = 4294967291
+spot_range = 19
+spot_angle = 59
+spot_attenuation = 1.0
+
+[node name="Collision" type="StaticBody3D" parent="."]
+
+[node name="C000_LampPost_Working" type="CollisionShape3D" parent="Collision"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 3, 0)
+shape = SubResource("col0")

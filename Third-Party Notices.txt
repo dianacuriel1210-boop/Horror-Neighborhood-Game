@@ -1,0 +1,16 @@
+Third-Party Notices - Horror Neighborhood Lite (Godot)
+
+This package uses the following third-party components:
+
+1. Archivo Black (font) - Copyright 2017 The Archivo Black Project Authors (https://github.com/Omnibus-Type/ArchivoBlack)
+   Licensed under the SIL Open Font License, Version 1.1 (https://openfontlicense.org).
+   Used to model the 3D lettering on the sedan number plate. The font file itself is not included.
+
+2. "soft rain drops.wav" (field recording) by bruno.auzet - https://freesound.org/people/bruno.auzet/sounds/664162/
+   Released under Creative Commons 0 (public domain dedication, https://creativecommons.org/publicdomain/zero/1.0/).
+   Used for audio/Rain_Drops_Bed.ogg (a 120 s loop cut from the recording, high-passed at 40 Hz, the loudest drops
+   turned down).
+
+3. "201004 Rain water dripping from trees at night.wav" (field recording) by djz - https://freesound.org/people/djz/sounds/537998/
+   Released under Creative Commons 0. Used for audio/House_Rain_Bed.ogg (a 60 s loop of rain running in a gutter
+   downspout, high-passed at 40 Hz).

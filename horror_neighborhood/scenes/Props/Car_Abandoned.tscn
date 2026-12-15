@@ -1,0 +1,28 @@
+[gd_scene load_steps=6 format=3]
+
+[ext_resource type="ArrayMesh" path="res://horror_neighborhood/meshes/m0003_Car_Abandoned.obj" id="1"]
+[ext_resource type="Material" path="res://horror_neighborhood/materials/M_Prop_Car_Abandoned.tres" id="2"]
+[ext_resource type="ArrayMesh" path="res://horror_neighborhood/meshes/m0012_Sedan19_001.obj" id="3"]
+[ext_resource type="Material" path="res://horror_neighborhood/materials/M_Glass_Vehicle.tres" id="4"]
+
+[sub_resource type="BoxShape3D" id="col0"]
+size = Vector3(4.3844, 1.4509, 2.0532)
+
+[node name="Car_Abandoned" type="Node3D"]
+
+[node name="N0000_Car_Abandoned" type="MeshInstance3D" parent="."]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 0)
+mesh = ExtResource("1")
+surface_material_override/0 = ExtResource("2")
+
+[node name="N0001_Glass" type="MeshInstance3D" parent="."]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 0)
+mesh = ExtResource("3")
+cast_shadow = 0
+surface_material_override/0 = ExtResource("4")
+
+[node name="Collision" type="StaticBody3D" parent="."]
+
+[node name="C000_Car_Abandoned" type="CollisionShape3D" parent="Collision"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.725441, 0)
+shape = SubResource("col0")

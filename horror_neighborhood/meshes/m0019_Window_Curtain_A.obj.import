@@ -1,0 +1,25 @@
+[remap]
+
+importer="wavefront_obj"
+importer_version=1
+type="Mesh"
+uid="uid://crgh1wi1tjkfc"
+path="res://.godot/imported/m0019_Window_Curtain_A.obj-fea436a915a903c8481db2bf47ba0b93.mesh"
+
+[deps]
+
+files=["res://.godot/imported/m0019_Window_Curtain_A.obj-fea436a915a903c8481db2bf47ba0b93.mesh"]
+
+source_file="res://horror_neighborhood/meshes/m0019_Window_Curtain_A.obj"
+dest_files=["res://.godot/imported/m0019_Window_Curtain_A.obj-fea436a915a903c8481db2bf47ba0b93.mesh", "res://.godot/imported/m0019_Window_Curtain_A.obj-fea436a915a903c8481db2bf47ba0b93.mesh"]
+
+[params]
+
+generate_tangents=true
+generate_lods=true
+generate_shadow_mesh=true
+generate_lightmap_uv2=false
+generate_lightmap_uv2_texel_size=0.2
+scale_mesh=Vector3(1, 1, 1)
+offset_mesh=Vector3(0, 0, 0)
+force_disable_mesh_compression=false

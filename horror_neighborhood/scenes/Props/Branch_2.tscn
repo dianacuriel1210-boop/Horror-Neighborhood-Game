@@ -1,0 +1,20 @@
+[gd_scene load_steps=4 format=3]
+
+[ext_resource type="ArrayMesh" path="res://horror_neighborhood/meshes/m0010_Branch_2.obj" id="1"]
+[ext_resource type="Material" path="res://horror_neighborhood/materials/M_Bark.tres" id="2"]
+
+[sub_resource type="BoxShape3D" id="col0"]
+size = Vector3(1.7872, 0.57542, 0.53701)
+
+[node name="Branch_2" type="Node3D"]
+
+[node name="N0000_Branch_2" type="MeshInstance3D" parent="."]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 0)
+mesh = ExtResource("1")
+surface_material_override/0 = ExtResource("2")
+
+[node name="Collision" type="StaticBody3D" parent="."]
+
+[node name="C000_Branch_2" type="CollisionShape3D" parent="Collision"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.883974, 0.238603, 0.210812)
+shape = SubResource("col0")

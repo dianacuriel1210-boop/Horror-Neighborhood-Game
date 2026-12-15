@@ -1,0 +1,12 @@
+[gd_scene load_steps=3 format=3]
+
+[ext_resource type="ArrayMesh" path="res://horror_neighborhood/meshes/m0007_Paper_0.obj" id="1"]
+[ext_resource type="Material" path="res://horror_neighborhood/materials/M_Paper.tres" id="2"]
+
+
+[node name="Paper_0" type="Node3D"]
+
+[node name="N0000_Paper_0" type="MeshInstance3D" parent="."]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 0)
+mesh = ExtResource("1")
+surface_material_override/0 = ExtResource("2")

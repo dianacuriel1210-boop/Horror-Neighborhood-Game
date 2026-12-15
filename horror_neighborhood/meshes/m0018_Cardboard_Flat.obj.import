@@ -1,0 +1,25 @@
+[remap]
+
+importer="wavefront_obj"
+importer_version=1
+type="Mesh"
+uid="uid://cj7jkel5skl8m"
+path="res://.godot/imported/m0018_Cardboard_Flat.obj-066e9c9371f9722d14c7cc1e8c75f3fa.mesh"
+
+[deps]
+
+files=["res://.godot/imported/m0018_Cardboard_Flat.obj-066e9c9371f9722d14c7cc1e8c75f3fa.mesh"]
+
+source_file="res://horror_neighborhood/meshes/m0018_Cardboard_Flat.obj"
+dest_files=["res://.godot/imported/m0018_Cardboard_Flat.obj-066e9c9371f9722d14c7cc1e8c75f3fa.mesh", "res://.godot/imported/m0018_Cardboard_Flat.obj-066e9c9371f9722d14c7cc1e8c75f3fa.mesh"]
+
+[params]
+
+generate_tangents=true
+generate_lods=true
+generate_shadow_mesh=true
+generate_lightmap_uv2=false
+generate_lightmap_uv2_texel_size=0.2
+scale_mesh=Vector3(1, 1, 1)
+offset_mesh=Vector3(0, 0, 0)
+force_disable_mesh_compression=false

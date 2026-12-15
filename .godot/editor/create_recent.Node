@@ -1,0 +1,11 @@
+Control
+SpotLight3D
+Button
+TextEdit
+CanvasLayer
+VirtualJoystickDX
+VirtualJoystick
+Marker3D
+CollisionShape3D
+Area3D
+Node3D

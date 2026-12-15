@@ -1,0 +1,15 @@
+[gd_resource type="ShaderMaterial" load_steps=2 format=3]
+
+[ext_resource type="Shader" path="res://horror_neighborhood/shaders/hn_grass.gdshader" id="1"]
+
+[resource]
+resource_name = "M_Grass"
+shader = ExtResource("1")
+shader_parameter/translucency = 0.22
+shader_parameter/gloss = 0.35
+shader_parameter/root_ao = 0.75
+shader_parameter/wind_speed = 1.9
+shader_parameter/wind_scale = 11
+shader_parameter/wind_flutter = 0.45
+shader_parameter/fade_start = 30
+shader_parameter/fade_end = 75

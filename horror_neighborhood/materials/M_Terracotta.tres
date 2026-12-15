@@ -1,0 +1,8 @@
+[gd_resource type="StandardMaterial3D" load_steps=1 format=3]
+
+
+[resource]
+resource_name = "M_Terracotta"
+albedo_color = Color(0.42, 0.25, 0.18, 1)
+roughness = 0.75
+metallic = 0
